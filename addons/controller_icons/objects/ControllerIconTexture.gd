@@ -237,7 +237,7 @@ const _NULL_SIZE := 2
 
 func _get_width() -> int:
 	if _can_be_shown():
-		var ret := _textures.reduce(func(accum: int, texture: Texture2D):
+		var ret = _textures.reduce(func(accum: int, texture: Texture2D):
 			if texture:
 				return accum + texture.get_width()
 			return accum
@@ -251,7 +251,7 @@ func _get_width() -> int:
 
 func _get_height() -> int:
 	if _can_be_shown():
-		var ret := _textures.reduce(func(accum: int, texture: Texture2D):
+		var ret = _textures.reduce(func(accum: int, texture: Texture2D):
 			if texture:
 				return max(accum, texture.get_height())
 			return accum
